@@ -1,0 +1,129 @@
+/* styles.css - versión proporcionada por el usuario (ajustada para CSS válido) */
+
+*{box-sizing:border-box}
+body{background-color:lightgray;margin:0;padding:16px;font-family:Segoe UI, Roboto, Arial, sans-serif}
+.container{width:980px;max-width:95%;margin:0 auto;display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:start}
+
+.container > h2{grid-column:1 / -1}
+
+section{ 
+    border: 3px solid blue;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 3px;
+    background-color: white;
+}
+
+label{ 
+    margin-top: 5px;
+    display:flex;align-items:center;gap:8px
+}
+
+h3{
+    color: white;
+    background-color: blue;
+    padding: 3px;
+    border-radius: 5px;
+    text-align: center;
+    margin:0 0 8px 0;
+}
+
+/* Layout de formulario en dos columnas */
+#tiendaForm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:center}
+#tiendaForm h3{margin:0 0 8px 0}
+#tiendaForm label{display:flex;flex-direction:column;gap:6px}
+#tiendaForm input[type="number"], #tiendaForm input[type="text"]{padding:6px 8px;border:1px solid #e5e7eb;border-radius:4px;width:100%}
+#tiendaForm .full-row{grid-column:1 / -1}
+#tiendaForm .button-row{grid-column:1 / -1;display:flex;gap:8px;justify-content:flex-end}
+#tiendaForm button{padding:8px 10px;border-radius:6px;border:none;background:#2563eb;color:white;cursor:pointer}
+
+h4{
+    margin-top: 1px;
+    margin-bottom: 0px;
+    font-style: italic;
+    font-weight: normal;
+    color: seagreen;
+}
+
+button{
+    margin-top: 10px;
+    background-color: #2563eb;
+    color: white;
+    border-radius: 6px;
+    padding: 8px 10px;
+    border:1px solid rgba(0,0,0,0.08);
+    cursor:pointer;
+}
+
+input{ 
+    width:100px;
+    padding:6px 8px;border:1px solid #ccc;border-radius:4px
+}
+select{padding:6px 8px;border:1px solid #ccc;border-radius:4px;background:white}
+
+table{width:100%;border-collapse:collapse}
+th, td{border:1px solid #cbd5e1;padding:14px 12px;vertical-align:middle;font-size:15px}
+th{background:#f1f5f9}
+
+#formImpresora{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-end;
+    width:250px;
+    background-color:white;
+    margin:auto;
+    margin-top:20px;
+    padding:8px;
+}
+
+#mainForm{
+    display:flex;
+    flex-direction:column;
+    width:auto;
+    max-width:100%;
+    background-color:white;
+    margin:0;
+    padding:8px;
+}
+
+.colCurrency{ 
+    text-align:right;
+    padding-left:10px;
+}
+
+.colNumber{ 
+    width:90px;
+    max-width:90px;
+    text-align:center;
+}
+
+.divSalida{
+    display:flex;
+    flex-direction:column;
+}
+
+/* Botonera en mainForm */
+.divBotones{display:flex;gap:8px;margin-bottom:18px}
+.divBotones button{padding:8px 10px;border-radius:6px;border:1px solid rgba(0,0,0,0.08);background:#2563eb;color:white;cursor:pointer}
+
+.divBotones button:hover, button:hover{filter:brightness(0.95)}
+
+h2{
+        text-align:center;
+        background-color:blue;
+        border-radius:10px;
+        width:150px;
+        margin:auto;
+        border:1px solid black;
+        color:white;
+        padding:6px 8px;
+}
+
+/* Responsivo ligero */
+@media (max-width:900px){
+    .container{grid-template-columns:1fr;}
+    .container > h2{grid-column:1}
+    #mainForm, #tiendaForm{margin:0 auto}
+    section{padding:8px}
+    input{width:80px}
+}

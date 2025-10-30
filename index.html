@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Pelu-Corte</title>
+        <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <div class="wrap">
+        <h1>Pelu-Corte - Panel</h1>
+
+        <!-- Formulario cliente (vista Clienteform) -->
+        <section id="Clienteform" class="section" hidden>
+            <h3>Cliente de pelo: <span id="Clienteform_iblTipo"></span></h3>
+            <label>Cédula:
+                <input id="Clienteform_incedula" type="text">
+            </label>
+            <label>Tipo de servicio:
+                <select id="Clienteform_intipoServicio" >
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                </select>
+            </label>
+
+            <div id="Clienteform_divextension" hidden>
+                <label>Extensión:
+                    <select id="Clienteform_inextension">
+                        <option value="si">si</option>
+                        <option value="no">no</option>
+                    </select>
+                </label>
+            </div>
+
+            <div id="Clienteform_divpermanente" hidden>
+                <label>Permanente:
+                    <select id="Clienteform_inpermanente">
+                        <option value="si">si</option>
+                        <option value="no">no</option>
+                    </select>
+                </label>
+            </div>
+
+                    <div class="controls">
+                        <button id="Clienteform_btAceptarCorto" hidden>Aceptar Corto</button>
+                        <button id="Clienteform_btAceptarLargo" hidden>Aceptar Largo</button>
+                        <button id="Clienteform_btCancelar" class="secondary">Cancelar</button>
+            </div>
+        </section>
+
+                <!-- Vista principal (mainForm) -->
+                <section id="mainForm" class="section">
+            <h3>Clientes Procesados</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>cedula</th>
+                        <th>tipo de servicio</th>
+                        <th>extension</th>
+                        <th>permanente</th>
+                        <th>precio base</th>
+                        <th>precio extension</th>
+                        <th>precio permanente</th>
+                        <th>descuento</th>
+                        <th>MontoTotal</th>
+                    </tr>
+                </thead>
+                <tbody id="mainForm_dataCliente"></tbody>
+            </table>
+
+            <div class="controls">
+                <button id="mainForm_agregarCorto">+ Cliente pelo Corto</button>
+                <button id="mainForm_agregarLargo">+ Cliente pelo Largo</button>
+            </div>
+
+            <h3>Info de la Peluquería</h3>
+            <div>Mayor Pago Realizado: $ <span id="mainForm_iblMayorPago"></span></div>
+        </section>
+    
+                
+    </div>
+
+    <script type="module">
+        // Cargar el index compilado que inicializa el MVC (usa dist/index.js emitido por tsc)
+        import IndexModule from './dist/index.js';
+        // La clase exportada en dist/index.js es la default y se instancia para precargar datos
+        new IndexModule();
+    </script>
+</body>
+</html>
